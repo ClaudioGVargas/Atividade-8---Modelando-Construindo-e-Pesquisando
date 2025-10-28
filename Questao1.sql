@@ -1,0 +1,1 @@
+select * from cardapio order by nome_item
